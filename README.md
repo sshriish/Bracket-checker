@@ -2,14 +2,13 @@
 
 **Mini Project Report**
 
-| | |
-|---|---|
-| *Shrish Sharan* |
-| *2023BCSE07AED010* |
-| *Winter Break Training Program* |
-| *Academic project* |
-| **Language** | Python 3 |
-| **Data Structure Used** | Stack (written from scratch) |
+
+ *Shrish Sharan* 
+ *2023BCSE07AED010* 
+ *Winter Break Training Program* 
+ *Academic project* 
+ * Python 3 *
+ **Data Structure Used** | Stack (written from scratch) |
 
 ---
 

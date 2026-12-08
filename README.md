@@ -2,14 +2,16 @@
 
 **Mini Project Report**
 
+| | |
+|---|---|
+| **Student Name** | Shrish Sharan |
+| **Roll No. / ID** | 2023BCSE07AED010 |
+| **Course / Program** | Winter Break Training Program |
+| **Project Type** | Academic project |
+| **Language** | Python 3 |
+| **Data Structure Used** | Stack (written from scratch) |
 
- |*Shrish Sharan*| 
- |*2023BCSE07AED010* |
- |*Winter Break Training Program*| 
- |*Academic project* |
- |* Python 3 *|
- **Data Structure Used** | Stack (written from scratch) |
-
+---
 ---
 
 ## 1. Aim
